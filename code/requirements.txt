@@ -1,0 +1,5 @@
+google-genai==1.66.0
+python-dotenv==1.2.2
+jupyter==1.1.1
+panel==1.8.9
+utils==1.0.2
